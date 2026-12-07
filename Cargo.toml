@@ -27,6 +27,3 @@ env_logger = "0.11"
 
 [workspace]
 members = ["may_rpc_test", "may_rpc_derive"]
-
-# [patch.crates-io]
-# may = { path = "../may" }
