@@ -18,9 +18,11 @@ impl Rpc for Server {
 
 fn main() {
     use may_rpc::TcpServer;
-    let total_client = 16;
+    let total_client = may::config().get_workers();
     let workers = 10000;
     let jobs_per_worker = 1000;
+
+    println!("total_client = {}", total_client);
 
     env_logger::init();
     may::config().set_pool_capacity(10000);
